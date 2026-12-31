@@ -7,11 +7,10 @@ butik-phone.jpg, tempahan-phone.jpg, restoran-phone.jpg
   demo checkout; restaurant: Lindap, a chef's counter). Any photographs visible inside these screenshots
   belong to those demos and are credited in demo/<name>/img/CREDITS.txt.
 
-homestay-phone.jpg, landing-phone.jpg
-  Screenshots of Irfan Hakimi's demo sites (/demo/homestay/ Lapan Selipar and
-  /demo/landing/ Sejuk Balik), taken at 375px wide on 2026-12-31 without the demo bar.
-  Both businesses are made up. The rooms inside homestay-phone.jpg are Unsplash photos,
-  credited in demo/homestay/img/CREDITS.txt. The aircond page is drawn in code.
+homestay-phone.jpg (and /images/homestay-demo.webp on the main site)
+  Screenshots of Irfan Hakimi's homestay demo, homestay-booking-plum.vercel.app,
+  taken on 2026-12-31. "Rumah Contoh" is a sample business. The room photos
+  inside it are from Unsplash, as noted on that site.
   tempahan-phone.jpg is no longer used on the page.
 
 Apart from the demo screenshots, no stock photos (Unsplash, Pexels or otherwise) are used on /kerja/.

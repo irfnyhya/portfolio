@@ -572,7 +572,7 @@
         gap: 20px;
       }
 
-      /* Demos: five big tappable cards, the last one across the full row */
+      /* Demos: four big tappable cards */
       .demos {
         margin-top: clamp(48px, 6vw, 88px);
       }
@@ -615,27 +615,6 @@
 
       .demo-card > span {
         padding-inline: 20px;
-      }
-
-      @media (min-width: 1025px) {
-        .demo-card:last-child {
-          grid-column: 1 / -1;
-          display: grid;
-          grid-template-columns: 1fr 1fr;
-          grid-template-rows: 1fr auto auto auto 1fr;
-          padding-bottom: 0;
-        }
-        .demo-card:last-child img {
-          grid-row: 1 / -1;
-          height: 100%;
-        }
-        .demo-card:last-child > span {
-          grid-column: 2;
-          padding-inline: clamp(24px, 3vw, 48px);
-        }
-        .demo-card:last-child .demo-kind {
-          align-self: end;
-        }
       }
 
       .demo-kind {
@@ -1796,7 +1775,7 @@
         <div class="demos" id="demos">
           <div class="demos-head" data-reveal>
             <h3 class="h-item">Try a demo</h3>
-            <p>Five example websites for small businesses. Open one on your phone and tap around, just like your customers would.</p>
+            <p>Four example websites for small businesses. Open one on your phone and tap around, just like your customers would.</p>
           </div>
           <div class="demo-cards">
             <a class="demo-card" href="/demo/butik/" data-reveal>
@@ -1806,11 +1785,11 @@
               <span class="demo-desc">Womenswear, handbags and heels with a full checkout: FPX, card, DuitNow QR and e-wallets (demo only, no money taken), order tracking, and an owner view of paid orders.</span>
               <span class="demo-go">View demo &rarr;</span>
             </a>
-            <a class="demo-card" href="/demo/homestay/" data-reveal style="--i: 1">
-              <img src="images/lapan-selipar.webp" width="1200" height="675" alt="Homestay demo: a drawn house cut open, with eight guests asleep and eight pairs of slippers outside" loading="lazy" />
+            <a class="demo-card" href="https://homestay-booking-plum.vercel.app/" target="_blank" rel="noopener noreferrer" data-reveal style="--i: 1">
+              <img src="images/homestay-demo.webp" width="1200" height="675" alt="Homestay demo: a dining room with green chairs above a bar for choosing dates and guests" loading="lazy" />
               <span class="demo-kind small">Homestay booking system</span>
-              <span class="demo-name">Lapan Selipar</span>
-              <span class="demo-desc">Add guests and see who sleeps where, then pick free dates and get the price. The owner confirms bookings and closes dates from a phone. In Malay and English.</span>
+              <span class="demo-name">Rumah Contoh</span>
+              <span class="demo-desc">Guests pick free dates on a calendar, see the weekday, weekend and festive prices, and send a booking. In Malay and English. Sample site, no real bookings.</span>
               <span class="demo-go">View demo &rarr;</span>
             </a>
             <a class="demo-card" href="/demo/restoran/" data-reveal style="--i: 2">
@@ -1830,13 +1809,6 @@
                 <a class="link" href="/demo/chez-nous/#seats">Choose your seat in 3D</a>
               </span>
             </div>
-            <a class="demo-card" href="/demo/landing/" data-reveal>
-              <img src="images/sejuk-balik.webp" width="1200" height="675" alt="Landing page demo: an open aircond unit with the blocked water tray marked in red" loading="lazy" />
-              <span class="demo-kind small">Landing page</span>
-              <span class="demo-name">Sejuk Balik</span>
-              <span class="demo-desc">One page for an aircond service. Tap the problem, see the part that usually fails and a sample price, and the WhatsApp message writes itself. In Malay.</span>
-              <span class="demo-go">View demo &rarr;</span>
-            </a>
           </div>
         </div>
 
