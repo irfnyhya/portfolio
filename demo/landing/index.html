@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sejuk Balik, servis aircond Lembah Klang (demo)</title>
+<meta name="description" content="Demo landing page servis aircond: tekan masalahnya, tengok bahagian yang selalu kena dan harga contoh. Bisnes rekaan, dibina oleh Irfan Hakimi.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#101820">
+<link rel="icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#masalah">Terus ke masalah aircond</a>
+<div class="demo-bar"><p>Demo. Bisnes rekaan.</p><a href="https://irfanhakimi.com/kerja/">Demo oleh Irfan Hakimi</a></div>
+
+<header class="top">
+  <p class="name">Sejuk Balik</p>
+  <button type="button" class="btn" data-wa>WhatsApp</button>
+</header>
+
+<main>
+  <section class="hero" id="masalah">
+    <div class="unit" id="unit" role="img" aria-label="Aircond dinding"></div>
+    <h1 data-h1>Aircond buat hal?</h1>
+    <form class="ask" autocomplete="off">
+      <fieldset>
+        <legend>Servis aircond rumah di Lembah Klang. Tekan masalahnya, nampak bahagian yang selalu kena dan harganya.</legend>
+        <div class="picks">
+          <label><input type="radio" name="hal" value="bocor" checked><span>Menitis air</span></label>
+          <label><input type="radio" name="hal" value="panas"><span>Tak sejuk</span></label>
+          <label><input type="radio" name="hal" value="bau"><span>Berbau</span></label>
+          <label><input type="radio" name="hal" value="bising"><span>Bising</span></label>
+          <label><input type="radio" name="hal" value="mati"><span>Tak hidup</span></label>
+        </div>
+      </fieldset>
+    </form>
+    <div class="result">
+      <div class="why" aria-live="polite">
+        <h2 data-cause>Saluran air tersumbat</h2>
+        <p data-why>Habuk dan lendir sumbat saluran. Air tak dapat keluar ke paip, jadi ia menitis dari depan.</p>
+      </div>
+      <div class="cost">
+        <p class="service"><span data-service>Cuci biasa</span> <strong data-total>RM 90</strong></p>
+        <div class="units"><span id="u">Berapa unit?</span>
+          <div class="count" role="group" aria-labelledby="u"><button type="button" data-less aria-label="Kurang satu unit"></button><output data-n>1</output><button type="button" data-more aria-label="Tambah satu unit"></button></div></div>
+      </div>
+      <div class="go">
+        <button type="button" class="btn big" data-wa>WhatsApp masalah ini</button>
+        <button type="button" class="btn big plain" data-after aria-pressed="false">Tengok lepas servis</button>
+      </div>
+      <p class="note">Harga contoh. Punca sebenar hanya pasti selepas juruteknik buka unit.</p>
+    </div>
+  </section>
+
+  <section class="prices">
+    <h2>Harga servis</h2>
+    <ul>
+      <li><h3>Cuci biasa</h3><p>Cuci penapis, lap coil dan sedut saluran air. Buat setiap 3 hingga 4 bulan.</p><strong>RM 90</strong></li>
+      <li><h3>Chemical wash</h3><p>Buka unit, rendam dan cuci bahagian dalam. Untuk yang berbau atau lama tak cuci.</p><strong>RM 150</strong></li>
+      <li><h3>Tambah gas</h3><p>Semak tekanan dan cari bocor dulu. Gas tak habis kalau tiada bocor.</p><strong>RM 120</strong></li>
+      <li><h3>Periksa rosak</h3><p>Cari punca dan beri harga baiki. Kalau jadi baiki, upah periksa ditolak.</p><strong>RM 60</strong></li>
+      <li><h3>Pasang baru</h3><p>Upah pasang dengan paip 10 kaki. Unit aircond beli sendiri.</p><strong>RM 350</strong></li>
+    </ul>
+    <p class="note">Semua harga contoh, untuk satu unit dinding 1.0 hingga 1.5 hp.</p>
+  </section>
+
+  <section class="parts">
+    <h2>Cuci biasa atau chemical wash?</h2>
+    <div class="scroll"><table>
+      <thead><tr><td></td><th scope="col">Cuci biasa</th><th scope="col">Chemical wash</th></tr></thead>
+      <tbody data-parts>
+        <tr data-part="filter"><th scope="row">Penapis</th><td class="y">Cuci</td><td class="y">Cuci</td></tr>
+        <tr data-part="coil"><th scope="row">Coil</th><td class="h">Sembur air</td><td class="y">Cuci dengan bahan kimia</td></tr>
+        <tr data-part="fan"><th scope="row">Kipas dalam</th><td class="h">Lap yang nampak</td><td class="y">Tanggal dan cuci</td></tr>
+        <tr data-part="tray"><th scope="row">Dulang air</th><td class="h">Sedut saluran</td><td class="y">Tanggal dan cuci</td></tr>
+        <tr><th scope="row">Masa</th><td>Lebih kurang 45 minit</td><td>Lebih kurang 2 jam</td></tr>
+      </tbody>
+    </table></div>
+    <p class="pick-it">Baru 3 atau 4 bulan sejak cuci? Cuci biasa cukup. Berbau, atau lebih setahun tak cuci? Pilih chemical wash.</p>
+  </section>
+
+  <section class="how">
+    <div>
+      <h2>Tiga mesej, siap</h2>
+      <ol>
+        <li>Anda hantar masalah dan kawasan.</li>
+        <li>Kami balas harga dan masa yang kosong.</li>
+        <li>Juruteknik datang dan semak dulu. Kalau harga berubah, kami beritahu sebelum mula kerja.</li>
+      </ol>
+    </div>
+    <div class="chat" aria-label="Contoh perbualan">
+      <p class="me" data-chat-1></p>
+      <p data-chat-2></p>
+      <p class="me">Boleh, Sabtu pagi.</p>
+      <p class="chat-note">Contoh perbualan</p>
+    </div>
+  </section>
+
+  <section class="area">
+    <h2>Rumah anda di mana?</h2>
+    <div class="towns" role="group" aria-label="Pilih kawasan" data-towns></div>
+    <p class="say" data-town-say aria-live="polite">Tekan kawasan anda. Ia masuk terus dalam mesej.</p>
+  </section>
+
+  <section class="faq">
+    <h2>Yang orang selalu tanya</h2>
+    <div>
+      <details><summary>Berapa kerap kena cuci?</summary><p>Kalau pasang setiap malam, 3 hingga 4 bulan sekali. Rumah tepi jalan besar atau ada kucing, mungkin lebih kerap.</p></details>
+      <details><summary>Betul ke aircond perlu tambah gas setiap tahun?</summary><p>Tak. Gas berpusing dalam paip tertutup. Kalau kurang, selalunya ada bocor yang perlu dibaiki dulu.</p></details>
+      <details><summary>Rumah jadi kotor tak?</summary><p>Kami pasang plastik keliling unit dan alas lantai. Alihkan barang di bawah aircond sebelum kami sampai.</p></details>
+      <details><summary>Kalau lepas servis masih menitis?</summary><p>WhatsApp kami dalam 14 hari. Kami datang semak semula tanpa upah datang. Ini contoh jaminan.</p></details>
+      <details><summary>Bayar macam mana?</summary><p>Lepas kerja siap dan anda dah cuba sendiri. Tunai, pindahan bank atau DuitNow QR.</p></details>
+    </div>
+  </section>
+
+  <section class="last">
+    <h2>Dah tahu masalahnya?</h2>
+    <p data-last>Menitis air: cuci biasa, 1 unit, RM 90. Harga contoh.</p>
+    <button type="button" class="btn big" data-wa>WhatsApp Sejuk Balik</button>
+  </section>
+</main>
+
+<footer>
+  <p>Sejuk Balik ialah bisnes rekaan. Harga, kawasan dan jaminan semuanya contoh.</p>
+  <p>Nak satu halaman macam ini untuk servis anda? <a href="https://irfanhakimi.com/kerja/">Tengok di irfanhakimi.com/kerja</a></p>
+</footer>
+
+<div class="dock"><p><span data-dock-service>Cuci biasa</span><strong data-dock-total>RM 90</strong></p><button type="button" class="btn" data-wa>WhatsApp</button></div>
+
+<dialog id="wa" aria-labelledby="wa-t">
+  <h2 id="wa-t">Mesej anda</h2>
+  <p class="to">Kepada Sejuk Balik, +60 00-000 0000 (nombor contoh)</p>
+  <label class="field">Kawasan <select data-town-select></select></label>
+  <p class="bubble" data-message></p>
+  <p class="demo-says">Demo: mesej ini tidak dihantar. Di laman sebenar, WhatsApp terus terbuka dengan mesej ini.</p>
+  <div class="dlg-act"><button type="button" class="btn big" data-copy>Salin mesej</button><button type="button" class="btn big plain" data-close>Tutup</button></div>
+</dialog>
+</body>
+</html>

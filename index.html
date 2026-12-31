@@ -428,6 +428,10 @@
         margin-top: 32px;
       }
 
+      .hero-copy .hero-biz {
+        margin-top: 24px;
+      }
+
       .hero-copy .now {
         margin-top: 28px;
       }
@@ -531,7 +535,7 @@
         margin-top: 16px;
       }
 
-      /* Services: five things businesses can hire me for */
+      /* Services: six things businesses can hire me for */
       .services {
         list-style: none;
         display: grid;
@@ -568,7 +572,7 @@
         gap: 20px;
       }
 
-      /* Demos: three big tappable cards */
+      /* Demos: five big tappable cards, the last one across the full row */
       .demos {
         margin-top: clamp(48px, 6vw, 88px);
       }
@@ -582,11 +586,12 @@
       .demo-cards {
         margin-top: 28px;
         display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: clamp(16px, 2vw, 28px);
       }
 
       .demo-card {
+        position: relative;
         display: flex;
         flex-direction: column;
         background: var(--surface);
@@ -603,13 +608,34 @@
 
       .demo-card img {
         width: 100%;
-        aspect-ratio: 4 / 3;
+        aspect-ratio: 16 / 9;
         object-fit: cover;
         background: var(--surface-2);
       }
 
       .demo-card > span {
         padding-inline: 20px;
+      }
+
+      @media (min-width: 1025px) {
+        .demo-card:last-child {
+          grid-column: 1 / -1;
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          grid-template-rows: 1fr auto auto auto 1fr;
+          padding-bottom: 0;
+        }
+        .demo-card:last-child img {
+          grid-row: 1 / -1;
+          height: 100%;
+        }
+        .demo-card:last-child > span {
+          grid-column: 2;
+          padding-inline: clamp(24px, 3vw, 48px);
+        }
+        .demo-card:last-child .demo-kind {
+          align-self: end;
+        }
       }
 
       .demo-kind {
@@ -639,12 +665,32 @@
         color: var(--accent);
       }
 
+      /* A card with two links: the main link covers the card, the second sits on top */
+      .demo-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 18px 28px;
+        align-items: baseline;
+      }
+
+      .demo-links .demo-go {
+        text-decoration: none;
+      }
+
+      .demo-links .demo-go::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+      }
+
+      .demo-links .link {
+        position: relative;
+        z-index: 1;
+      }
+
       @media (max-width: 1024px) {
         .demo-cards {
           grid-template-columns: 1fr;
-        }
-        .demo-card img {
-          aspect-ratio: 16 / 9;
         }
         .demo-card > span { padding-inline: 18px; }
       }
@@ -1454,6 +1500,10 @@
               <a class="link" href="#services">Work with me</a>
               <a class="link" href="#work">See the work</a>
             </div>
+            <p class="hero-biz">
+              Own a business?
+              <a class="link" href="/kerja/">Get a website</a>
+            </p>
             <p class="now muted" data-now>
               Based in Kuala Lumpur, GMT+8.
             </p>
@@ -1549,7 +1599,7 @@
             <h3 class="h-item">Sanding</h3>
             <p class="kind small">Web app, digital wedding cards</p>
             <p>
-              Malaysian digital wedding invitations with 141 designs and
+              Malaysian digital wedding invitations with 171 designs and
               thousands of choices, opening like the real thing. Guests RSVP, leave ucapan and get directions
               on the card, while couples track it all in a dashboard.
             </p>
@@ -1723,18 +1773,22 @@
             <p>A fast, mobile friendly site that shows what you do and gets customers to call, message or visit.</p>
           </li>
           <li data-reveal style="--i: 1">
+            <h3 class="h-item">Landing pages</h3>
+            <p>One page for one offer, product or ad on Facebook, TikTok or Google, with one clear button to WhatsApp or order. A business website covers everything you do.</p>
+          </li>
+          <li data-reveal style="--i: 2">
             <h3 class="h-item">Booking and order systems</h3>
             <p>Let customers book a slot or place an order online, with a simple dashboard for you to manage it all.</p>
           </li>
-          <li data-reveal style="--i: 2">
+          <li data-reveal>
             <h3 class="h-item">Custom web and mobile apps</h3>
             <p>Tools built around how your business actually runs, on the web, Android or iPhone.</p>
           </li>
-          <li data-reveal>
+          <li data-reveal style="--i: 1">
             <h3 class="h-item">UI design</h3>
             <p>Clean, easy screens for a new product or a refresh of the one you already have.</p>
           </li>
-          <li data-reveal style="--i: 1">
+          <li data-reveal style="--i: 2">
             <h3 class="h-item">3D model design</h3>
             <p>3D models of products, spaces or characters, ready for the web, print or video.</p>
           </li>
@@ -1742,7 +1796,7 @@
         <div class="demos" id="demos">
           <div class="demos-head" data-reveal>
             <h3 class="h-item">Try a demo</h3>
-            <p>Three example websites for small businesses. Open one on your phone and tap around, just like your customers would.</p>
+            <p>Five example websites for small businesses. Open one on your phone and tap around, just like your customers would.</p>
           </div>
           <div class="demo-cards">
             <a class="demo-card" href="/demo/butik/" data-reveal>
@@ -1752,11 +1806,11 @@
               <span class="demo-desc">Womenswear, handbags and heels with a full checkout: FPX, card, DuitNow QR and e-wallets (demo only, no money taken), order tracking, and an owner view of paid orders.</span>
               <span class="demo-go">View demo &rarr;</span>
             </a>
-            <a class="demo-card" href="/demo/tempahan/" data-reveal style="--i: 1">
-              <img src="demo/tempahan/img/bilik-rawatan.jpg" alt="Booking demo: a dental treatment room" loading="lazy" />
-              <span class="demo-kind small">Booking and admin system</span>
-              <span class="demo-name">Teratai Biru dental clinic</span>
-              <span class="demo-desc">Customers pick a service, date and free slot and pay a deposit. The admin dashboard tracks bookings, deposits and closed days.</span>
+            <a class="demo-card" href="/demo/homestay/" data-reveal style="--i: 1">
+              <img src="images/lapan-selipar.webp" width="1200" height="675" alt="Homestay demo: a drawn house cut open, with eight guests asleep and eight pairs of slippers outside" loading="lazy" />
+              <span class="demo-kind small">Homestay booking system</span>
+              <span class="demo-name">Lapan Selipar</span>
+              <span class="demo-desc">Add guests and see who sleeps where, then pick free dates and get the price. The owner confirms bookings and closes dates from a phone. In Malay and English.</span>
               <span class="demo-go">View demo &rarr;</span>
             </a>
             <a class="demo-card" href="/demo/restoran/" data-reveal style="--i: 2">
@@ -1764,6 +1818,23 @@
               <span class="demo-kind small">Restaurant website</span>
               <span class="demo-name">Lindap</span>
               <span class="demo-desc">A twelve seat chef's counter with an open kitchen, a menu with photos, and a seat booking that arrives as a ready WhatsApp message.</span>
+              <span class="demo-go">View demo &rarr;</span>
+            </a>
+            <div class="demo-card" data-reveal style="--i: 3">
+              <img src="images/chez-nous-seats.webp" width="1200" height="675" alt="Chez Nous demo: a seat plan of the counter beside the 3D view from seat 5" loading="lazy" />
+              <span class="demo-kind small">Restaurant with 3D seat view</span>
+              <span class="demo-name" id="demo-cn">Chez Nous</span>
+              <span class="demo-desc">A ten seat French chef's counter. Guests pick a date and time, tap their own seats and see the view from each one in 3D before they book.</span>
+              <span class="demo-links">
+                <a class="demo-go" href="/demo/chez-nous/" aria-describedby="demo-cn">View demo &rarr;</a>
+                <a class="link" href="/demo/chez-nous/#seats">Choose your seat in 3D</a>
+              </span>
+            </div>
+            <a class="demo-card" href="/demo/landing/" data-reveal>
+              <img src="images/sejuk-balik.webp" width="1200" height="675" alt="Landing page demo: an open aircond unit with the blocked water tray marked in red" loading="lazy" />
+              <span class="demo-kind small">Landing page</span>
+              <span class="demo-name">Sejuk Balik</span>
+              <span class="demo-desc">One page for an aircond service. Tap the problem, see the part that usually fails and a sample price, and the WhatsApp message writes itself. In Malay.</span>
               <span class="demo-go">View demo &rarr;</span>
             </a>
           </div>
@@ -1777,6 +1848,7 @@
               href="mailto:irfanyahya808@gmail.com?subject=Project%20enquiry"
               >Ask for a quote</a
             >
+            <a class="link" href="/kerja/">For business owners</a>
             <a class="link" href="#contact">Other ways to reach me</a>
           </div>
         </div>

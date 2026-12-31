@@ -681,3 +681,6 @@ h1, h2, h3, .h2, .step h2, .quick h3, .dish h3, .card h3, .steps h3, .faq summar
   .status .dot, .ticket-status .dot, .pin .dot { animation: none; }
   .step, .step.back { transform: none; }
 }
+
+/* Link to the 3D seat view demo, under the booking box */
+.fine-link { display: inline-block; padding-block: .8rem; margin-block: -.8rem; color: var(--ivory); text-decoration: underline; text-underline-offset: 3px; }

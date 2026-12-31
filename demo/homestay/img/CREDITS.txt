@@ -1,0 +1,13 @@
+Images in demo/homestay/img/
+
+Room photos: Unsplash (Unsplash Licence, free to use, credit not required). They are
+stand-ins, not photos of a real homestay. Taken from Irfan's own homestay booking
+site, where these images.unsplash.com photo ids are recorded:
+  1617806118233, 1616486338812 (cropped), 1615874959474, 1595526114035,
+  1617325247661, 1556911220, 1615529182904
+The photographers' names were not recorded there.
+
+peta.webp: map of Melaka, (c) OpenStreetMap contributors, ODbL.
+  https://www.openstreetmap.org/copyright
+
+The house, people, cars and slippers are drawn in code (app.js) for this demo.

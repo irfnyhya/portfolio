@@ -6,7 +6,7 @@
     <title>Irfan Hakimi | Laman web dan sistem untuk bisnes kecil</title>
     <meta
       name="description"
-      content="Laman web, kedai online dan sistem tempahan untuk kedai, klinik dan servis kecil di Malaysia. Cuba empat demo di telefon anda dan minta sebut harga percuma di WhatsApp."
+      content="Laman web, kedai online dan sistem tempahan untuk kedai, klinik dan servis kecil di Malaysia. Cuba lima demo di telefon anda dan minta sebut harga percuma di WhatsApp."
     />
     <link rel="canonical" href="https://irfanhakimi.com/kerja/" />
     <meta property="og:type" content="website" />
@@ -21,7 +21,7 @@
     <meta property="og:image" content="https://irfanhakimi.com/kerja/og.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Laman web bisnes anda, dengan tiga demo dalam telefon" />
+    <meta property="og:image:alt" content="Laman web bisnes anda, dengan demo dalam telefon" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#000000" />
     <link
@@ -438,6 +438,98 @@
         max-width: 44ch;
       }
 
+      /* Starting prices */
+      .prices-block {
+        margin-top: clamp(48px, 6vw, 88px);
+      }
+
+      .prices {
+        margin-top: 28px;
+        list-style: none;
+        display: grid;
+        gap: 12px;
+      }
+
+      .prices li {
+        background: var(--surface);
+        padding: 24px clamp(20px, 2.4vw, 32px) 28px;
+        display: grid;
+        gap: 12px;
+        align-content: start;
+        justify-items: start;
+      }
+
+      .prices-note {
+        margin-top: 20px;
+        color: var(--muted);
+      }
+
+      .prices-note a {
+        display: inline-block;
+        padding-block: 10px;
+        color: var(--ink);
+      }
+
+      .prices h3 {
+        font-size: var(--step-body);
+        font-weight: 600;
+      }
+
+      .prices .from {
+        font-family: var(--font-display);
+        font-size: 1.75rem;
+        line-height: 1.3;
+        white-space: nowrap;
+        color: var(--accent);
+      }
+
+      /* Who I am */
+      .about {
+        display: grid;
+        gap: 32px;
+        align-items: center;
+      }
+
+      .about-photo {
+        width: 100%;
+        max-width: 420px;
+        height: auto;
+      }
+
+      .about-text {
+        display: grid;
+        gap: 20px;
+        justify-items: start;
+      }
+
+      /* Questions */
+      .faq {
+        margin-top: 40px;
+        max-width: 860px;
+        display: grid;
+        gap: 8px;
+      }
+
+      .faq details {
+        background: var(--surface);
+      }
+
+      .faq summary {
+        min-height: 56px;
+        padding: 16px 20px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+
+      .faq summary::marker {
+        color: var(--accent);
+      }
+
+      .faq details p {
+        padding: 0 20px 22px;
+        max-width: 60ch;
+      }
+
       /* Sections */
       section {
         margin-top: var(--gap-section);
@@ -473,7 +565,7 @@
       }
 
       .demo:nth-child(2) .demo-stage {
-        background: #10222a;
+        background: #0f2a24;
       }
 
       .demo:nth-child(3) .demo-stage {
@@ -482,6 +574,10 @@
 
       .demo:nth-child(4) .demo-stage {
         background: #0e0d0b;
+      }
+
+      .demo:nth-child(5) .demo-stage {
+        background: #2b2204;
       }
 
       .demo-stage .phone {
@@ -871,8 +967,18 @@
           row-gap: 44px;
         }
 
-        .steps {
+        .steps,
+        .prices {
           grid-template-columns: 1fr 1fr;
+        }
+
+        .prices li:last-child {
+          grid-column: 1 / -1;
+        }
+
+        .about {
+          grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+          column-gap: clamp(32px, 5vw, 96px);
         }
 
         .band {
@@ -962,6 +1068,19 @@
 
         .steps {
           grid-template-columns: repeat(4, 1fr);
+        }
+
+        .prices {
+          grid-template-columns: repeat(6, 1fr);
+        }
+
+        .prices li,
+        .prices li:last-child {
+          grid-column: span 2;
+        }
+
+        .prices li:nth-child(n + 4) {
+          grid-column: span 3;
         }
 
         .products {
@@ -1068,6 +1187,7 @@
       <a class="wordmark" href="/" aria-label="Irfan Hakimi, laman utama">Irfan Hakimi</a>
       <ul class="nav-links">
         <li><a href="#demo" data-i18n="navDemo">Demo</a></li>
+        <li><a href="#harga" data-i18n="navPrice">Harga</a></li>
         <li><a href="#cara" data-i18n="navHow">Cara</a></li>
         <li><a href="#servis" data-i18n="navServices">Servis</a></li>
         <li><a href="#hubungi" data-i18n="navContact">Hubungi</a></li>
@@ -1099,8 +1219,8 @@
 
         <div>
           <div class="fan" id="fan">
-            <a class="phone p-left" href="/demo/tempahan/" aria-label="Demo Klinik Pergigian Teratai Biru">
-              <span class="screen"><img src="/kerja/img/tempahan-phone.jpg" width="450" height="2295" alt="" data-dur="16s" /></span>
+            <a class="phone p-left" href="/demo/homestay/" aria-label="Demo Lapan Selipar">
+              <span class="screen"><img src="/kerja/img/homestay-phone.jpg" width="450" height="3897" alt="" /></span>
             </a>
             <a class="phone p-mid" href="/demo/butik/" aria-label="Demo Maison Ve’ra">
               <span class="screen"><img src="/kerja/img/butik-phone.jpg" width="450" height="3897" alt="" /></span>
@@ -1109,7 +1229,7 @@
               <span class="screen"><img src="/kerja/img/restoran-phone.jpg" width="450" height="3897" alt="" /></span>
             </a>
           </div>
-          <p class="fan-caption" data-i18n="fanCaption">Tiga demo sebenar. Tekan mana mana telefon untuk cuba.</p>
+          <p class="fan-caption" data-i18n="fanCaption">Tekan mana-mana telefon untuk cuba. Lima demo ada di bawah.</p>
         </div>
       </div>
 
@@ -1124,10 +1244,49 @@
           </ul>
         </div>
         <p data-i18n="priceText">
-          Setiap bisnes lain keperluannya. Lepas kita sembang, saya beri satu
-          harga yang jelas, dengan tempoh siap dan apa yang termasuk. Tiada caj
+          Setiap bisnes lain keperluannya, jadi harga mula di bawah hanya
+          panduan, bukan pakej. Lepas kita sembang, saya beri satu harga yang
+          jelas, dengan tempoh siap dan apa yang termasuk. Tiada caj
           tersembunyi.
         </p>
+      </div>
+
+      <!-- Starting prices. Each one appears twice: here in Malay and in the EN list in the script. -->
+      <div class="wrap prices-block" role="region" aria-labelledby="mula-h">
+        <h2 class="h-item" id="mula-h" data-i18n="fromTitle">Harga mula ikut jenis laman</h2>
+        <ul class="prices">
+          <li>
+            <h3 data-i18n="f1Title">Laman web bisnes</h3>
+            <p class="from" data-i18n="f1Price">dari RM850</p>
+            <p data-i18n="f1Text">Sampai 5 halaman. Terangkan bisnes anda, dan pelanggan terus telefon, mesej atau datang.</p>
+            <a class="link" href="/demo/restoran/" data-i18n="f1Demo">Contoh: Lindap</a>
+          </li>
+          <li>
+            <h3 data-i18n="f5Title">Landing page</h3>
+            <p class="from" data-i18n="f5Price">dari RM350</p>
+            <p data-i18n="f5Text">1 halaman untuk satu tawaran, dengan satu butang ke WhatsApp atau pesanan.</p>
+            <a class="link" href="/demo/landing/" data-i18n="f5Demo">Contoh: Sejuk Balik</a>
+          </li>
+          <li>
+            <h3 data-i18n="f2Title">Sistem tempahan</h3>
+            <p class="from" data-i18n="f2Price">dari RM1,500</p>
+            <p data-i18n="f2Text">Pelanggan pilih tarikh dan masa sendiri. Anda urus dari satu skrin.</p>
+            <a class="link" href="/demo/homestay/" data-i18n="f2Demo">Contoh: Lapan Selipar</a>
+          </li>
+          <li>
+            <h3 data-i18n="f3Title">Kedai online</h3>
+            <p class="from" data-i18n="f3Price">dari RM1,800</p>
+            <p data-i18n="f3Text">Katalog, troli dan bayaran online, dengan senarai pesanan untuk anda.</p>
+            <a class="link" href="/demo/butik/" data-i18n="f3Demo">Contoh: Maison Ve’ra</a>
+          </li>
+          <li>
+            <h3 data-i18n="f4Title">Aplikasi web dan telefon</h3>
+            <p class="from" data-i18n="f4Price">dari RM3,500</p>
+            <p data-i18n="f4Text">Aplikasi yang ikut cara bisnes anda berjalan. Kita sembang dulu.</p>
+            <a class="link" data-wa="general" href="https://wa.me/60184090065" data-i18n="f4Demo">Tanya di WhatsApp</a>
+          </li>
+        </ul>
+        <p class="prices-note" data-i18n="fromNote">Domain dan hosting dibayar berasingan. <a href="#soalan">Tengok anggaran kosnya</a>.</p>
       </div>
 
       <!-- Demos -->
@@ -1135,7 +1294,7 @@
         <div class="section-head" data-reveal>
           <h2 class="h-section" id="demo-h" data-i18n="demoTitle">Cuba demo dulu</h2>
           <p class="lead" data-i18n="demoLead">
-            Empat bisnes contoh. Buka di telefon anda dan tekan apa sahaja,
+            Lima bisnes contoh. Buka di telefon anda dan tekan apa sahaja,
             macam pelanggan anda nanti.
           </p>
         </div>
@@ -1165,22 +1324,23 @@
           </li>
           <li class="demo">
             <div class="demo-stage" data-reveal>
-              <a class="phone" href="/demo/tempahan/" tabindex="-1" aria-hidden="true">
-                <span class="screen"><img src="/kerja/img/tempahan-phone.jpg" width="450" height="2295" loading="lazy" alt="" data-dur="16s" /></span>
+              <a class="phone" href="/demo/homestay/" tabindex="-1" aria-hidden="true">
+                <span class="screen"><img src="/kerja/img/homestay-phone.jpg" width="450" height="3897" loading="lazy" alt="" /></span>
               </a>
             </div>
             <div class="demo-text" data-reveal style="--i: 1">
-              <h3 class="h-item" id="d2-title">Klinik Pergigian Teratai Biru</h3>
-              <p class="kind" data-i18n="d2Kind">Sistem tempahan dan admin</p>
+              <h3 class="h-item" id="d2-title">Lapan Selipar</h3>
+              <p class="kind" data-i18n="d2Kind">Homestay dengan sistem tempahan</p>
               <p data-i18n="d2Text">
-                Pesakit pilih rawatan, tarikh dan masa sendiri. Klinik nampak
-                semua tempahan hari ini dan boleh tutup tarikh cuti dari skrin
-                admin.
+                Satu rumah di Melaka untuk lapan orang. Tetamu tambah bilangan
+                orang dan terus nampak siapa tidur bilik mana, kemudian pilih
+                tarikh kosong dan nampak harganya. Tuan rumah sahkan tempahan
+                dan tutup tarikh dari telefon.
               </p>
-              <p class="fits" data-i18n="d2Fits"><b>Sesuai untuk</b> klinik, tuisyen, gim, homestay, servis aircond, cuci rumah dan cuci kereta.</p>
+              <p class="fits" data-i18n="d2Fits"><b>Sesuai untuk</b> homestay, chalet, villa, dewan dan kereta sewa. Klinik, tuisyen dan gim pun boleh guna sistem tempahan yang sama.</p>
               <div class="demo-actions">
-                <a class="btn btn-accent" href="/demo/tempahan/" aria-describedby="d2-title" data-i18n="seeDemo">Tengok demo</a>
-                <a class="link" href="/demo/tempahan/#admin" data-i18n="d2Admin">Skrin admin (PIN 1234)</a>
+                <a class="btn btn-accent" href="/demo/homestay/" aria-describedby="d2-title" data-i18n="seeDemo">Tengok demo</a>
+                <a class="link" href="/demo/homestay/#tuan-rumah" data-i18n="d2Admin">Paparan tuan rumah (PIN 1234)</a>
               </div>
             </div>
           </li>
@@ -1224,6 +1384,26 @@
               <div class="demo-actions">
                 <a class="btn btn-accent" href="/demo/chez-nous/" aria-describedby="d4-title" data-i18n="seeDemo">Tengok demo</a>
                 <a class="link" href="/demo/chez-nous/#seats" data-i18n="d4Seat">Pilih kerusi dalam 3D</a>
+              </div>
+            </div>
+          </li>
+          <li class="demo">
+            <div class="demo-stage" data-reveal>
+              <a class="phone" href="/demo/landing/" tabindex="-1" aria-hidden="true">
+                <span class="screen"><img src="/kerja/img/landing-phone.jpg" width="450" height="3897" loading="lazy" alt="" /></span>
+              </a>
+            </div>
+            <div class="demo-text" data-reveal style="--i: 1">
+              <h3 class="h-item" id="d5-title">Sejuk Balik</h3>
+              <p class="kind" data-i18n="d5Kind">Landing page servis aircond</p>
+              <p data-i18n="d5Text">
+                Satu halaman, satu kerja: buat orang WhatsApp. Pelanggan tekan
+                masalah aircond, nampak bahagian yang selalu rosak dan harga
+                contoh, dan mesej terus siap ditulis.
+              </p>
+              <p class="fits" data-i18n="d5Fits"><b>Sesuai untuk</b> servis aircond, paip, cuci rumah dan kereta, satu produk, atau iklan di Facebook, TikTok dan Google.</p>
+              <div class="demo-actions">
+                <a class="btn btn-accent" href="/demo/landing/" aria-describedby="d5-title" data-i18n="seeDemo">Tengok demo</a>
               </div>
             </div>
           </li>
@@ -1300,22 +1480,37 @@
             <p data-i18n="s1Text">Laman yang laju dan kemas di telefon, supaya pelanggan senang telefon, mesej atau datang ke kedai anda.</p>
           </li>
           <li data-reveal style="--i: 1">
+            <h3 class="h-item" data-i18n="s6Title">Landing page</h3>
+            <p data-i18n="s6Text">Satu halaman untuk satu tawaran, produk atau iklan Facebook, TikTok atau Google. Butangnya satu sahaja: WhatsApp atau pesan. Laman web bisnes pula ceritakan semua yang anda buat.</p>
+          </li>
+          <li data-reveal>
             <h3 class="h-item" data-i18n="s2Title">Sistem tempahan dan pesanan</h3>
             <p data-i18n="s2Text">Pelanggan tempah slot atau buat pesanan sendiri, dan anda urus semuanya dari satu skrin yang mudah.</p>
           </li>
-          <li data-reveal>
+          <li data-reveal style="--i: 1">
             <h3 class="h-item" data-i18n="s3Title">Aplikasi web dan telefon</h3>
             <p data-i18n="s3Text">Aplikasi yang ikut cara bisnes anda berjalan, di web, Android atau iPhone.</p>
           </li>
-          <li data-reveal style="--i: 1">
+          <li data-reveal>
             <h3 class="h-item" data-i18n="s4Title">Reka bentuk skrin</h3>
             <p data-i18n="s4Text">Skrin yang kemas dan senang difahami, untuk produk baru atau yang anda sudah ada.</p>
           </li>
-          <li data-reveal>
+          <li data-reveal style="--i: 1">
             <h3 class="h-item" data-i18n="s5Title">Model 3D</h3>
             <p data-i18n="s5Text">Model 3D untuk produk, ruang atau perabot, sedia untuk web, cetakan atau video.</p>
           </li>
         </ul>
+      </section>
+
+      <!-- Who I am -->
+      <section class="wrap about" id="saya" aria-labelledby="saya-h">
+        <img class="about-photo" src="/kerja/img/irfan.jpg" width="500" height="625" loading="lazy" alt="Irfan Hakimi bersut gelap dan berkaca mata" data-i18n-alt="altIrfan" data-reveal />
+        <div class="about-text" data-reveal style="--i: 1">
+          <h2 class="h-section" id="saya-h" data-i18n="abTitle">Siapa saya</h2>
+          <p class="lead" data-i18n="abText1">Saya Irfan, solutions engineer di Kuala Lumpur. Saya bina laman web dan sistem untuk bisnes kecil secara sambilan.</p>
+          <p class="lead" data-i18n="abText2">Anda sembang terus dengan saya, dan saya sendiri yang reka dan bina laman anda.</p>
+          <a class="link" href="/" data-i18n="abLink">Lihat portfolio penuh saya (English)</a>
+        </div>
       </section>
 
       <!-- Own products as proof -->
@@ -1327,19 +1522,19 @@
         <div class="products">
           <article class="product" data-reveal>
             <figure>
-              <img src="../images/dpkadkahwin.webp" width="1024" height="455" loading="lazy" alt="Sanding: kad kahwin digital dengan RSVP" data-i18n-alt="altSanding" />
+              <img src="/images/dpkadkahwin.webp" width="1024" height="455" loading="lazy" alt="Sanding: kad kahwin digital dengan RSVP" data-i18n-alt="altSanding" />
             </figure>
             <h3 class="h-item">Sanding</h3>
             <p class="where">kadkahwin.website</p>
             <p data-i18n="p1Text">
-              Kad kahwin digital dengan 141 reka bentuk dan beribu pilihan.
+              Kad kahwin digital dengan 171 reka bentuk dan beribu pilihan.
               Tetamu boleh RSVP, tulis ucapan dan dapat arah ke majlis.
             </p>
             <a class="link" href="https://kadkahwin.website" target="_blank" rel="noopener noreferrer" data-i18n="openSite">Buka laman ↗</a>
           </article>
           <article class="product" data-reveal style="--i: 1">
             <figure>
-              <img src="../images/dpmuseum.png" width="1024" height="457" loading="lazy" alt="Museum of Us: bilik galeri 3D dengan gambar di dinding" data-i18n-alt="altMuseum" />
+              <img src="/images/dpmuseum.png" width="1024" height="457" loading="lazy" alt="Museum of Us: bilik galeri 3D dengan gambar di dinding" data-i18n-alt="altMuseum" />
             </figure>
             <h3 class="h-item">Museum of Us</h3>
             <p class="where">museumofus.online</p>
@@ -1349,6 +1544,35 @@
             </p>
             <a class="link" href="https://museumofus.online" target="_blank" rel="noopener noreferrer" data-i18n="openSite">Buka laman ↗</a>
           </article>
+        </div>
+      </section>
+
+      <!-- Questions owners ask. -->
+      <section class="wrap" id="soalan" aria-labelledby="soalan-h">
+        <div class="section-head" data-reveal>
+          <h2 class="h-section" id="soalan-h" data-i18n="fqTitle">Soalan biasa</h2>
+        </div>
+        <div class="faq" data-reveal>
+          <details>
+            <summary data-i18n="q1">Berapa lama nak siap?</summary>
+            <p data-i18n="a1">Biasanya 1 hingga 2 minggu untuk laman web biasa. Tempoh sebenar saya beri sekali dengan sebut harga.</p>
+          </details>
+          <details>
+            <summary data-i18n="q2">Perlu bayar deposit?</summary>
+            <p data-i18n="a2">Ya, 50% untuk mula. Bakinya anda bayar sebelum laman dilancarkan.</p>
+          </details>
+          <details>
+            <summary data-i18n="q3">Siapa bayar domain dan hosting?</summary>
+            <p data-i18n="a3">Domain ialah nama laman anda, contohnya kedaianda.com. Hosting ialah tempat laman itu disimpan. Anda yang bayar, dan dua-dua atas nama anda sendiri. Untuk laman web biasa, domain lebih kurang RM60 hingga RM90 setahun dan hosting lebih kurang RM100 hingga RM350 setahun, ikut syarikat yang anda pilih. Harga tahun pertama selalunya promosi, jadi semak juga harga sambung.</p>
+          </details>
+          <details>
+            <summary data-i18n="q4">Boleh minta ubah?</summary>
+            <p data-i18n="a4">Boleh. Saya hantar link untuk anda cuba di telefon, anda beri komen dan saya ubah sebelum dilancarkan. Harga termasuk 2 pusingan pembetulan.</p>
+          </details>
+          <details>
+            <summary data-i18n="q5">Lepas siap, ada bantuan?</summary>
+            <p data-i18n="a5">Saya tunjuk cara guna dan kemas kini laman anda. Bantuan percuma selama 30 hari selepas lancar. Lepas itu, kalau anda mahu saya terus jaga, RM80 sebulan: saya buat perubahan kecil pada teks dan gambar, dan bantu kalau laman ada masalah.</p>
+          </details>
         </div>
       </section>
 
@@ -1404,6 +1628,7 @@
 
       const EN = {
         navDemo: "Demos",
+        navPrice: "Prices",
         navHow: "How",
         navServices: "Services",
         navContact: "Contact",
@@ -1413,27 +1638,49 @@
         heroWa: "WhatsApp for a free quote",
         heroDemo: "Or try the demos first",
         heroNote: "Free quote. No fixed packages.",
-        fanCaption: "Three real demos. Tap any phone to try it.",
+        fanCaption: "Tap any phone to try it. All five demos are below.",
         priceTitle: "Price",
         pp1: "Free quote",
         pp2: "Priced per project",
         pp3: "No fixed packages",
         priceText:
-          "Every business needs something different. After we talk, I give you one clear price, with the finish date and what is included. No hidden charges.",
+          "Every business needs something different, so the starting prices below are a guide, not packages. After we talk, I give you one clear price, with the finish date and what is included. No hidden charges.",
+        fromTitle: "Starting prices by type of site",
+        fromNote: 'Domain and hosting are paid separately. <a href="#soalan">See what they cost</a>.',
+        f1Title: "Business website",
+        f1Price: "from RM850",
+        f1Text: "Up to 5 pages. Shows what you do, so customers call, message or visit.",
+        f1Demo: "Example: Lindap",
+        f5Title: "Landing page",
+        f5Price: "from RM350",
+        f5Text: "1 page for one offer, with one button to WhatsApp or order.",
+        f5Demo: "Example: Sejuk Balik",
+        f2Title: "Booking system",
+        f2Price: "from RM1,500",
+        f2Text: "Customers pick their own date and time. You manage it from one screen.",
+        f2Demo: "Example: Lapan Selipar",
+        f3Title: "Online shop",
+        f3Price: "from RM1,800",
+        f3Text: "A catalogue, cart and online payment, with an order list for you.",
+        f3Demo: "Example: Maison Ve’ra",
+        f4Title: "Web and mobile app",
+        f4Price: "from RM3,500",
+        f4Text: "An app built around how your business runs. Let's talk first.",
+        f4Demo: "Ask on WhatsApp",
         demoTitle: "Try the demos",
         demoLead:
-          "Four example businesses. Open them on your phone and tap anything, just like your customers would.",
+          "Five example businesses. Open them on your phone and tap anything, just like your customers would.",
         d1Kind: "Online shop with checkout",
         d1Text:
           "Womenswear, handbags and heels. Customers fill a cart and pay by FPX, card, DuitNow QR, digital wallet or Atome, then get an order confirmation with tracking. The owner sees every paid order. Demo only, no money is taken.",
         d1Fits: "<b>Good for</b> boutiques, florists, frozen food, cakes and bakeries.",
         d1Owner: "Owner view",
-        d2Kind: "Booking and admin system",
+        d2Kind: "Homestay with a booking system",
         d2Text:
-          "Patients choose their own treatment, date and time. The clinic sees every booking for today and can close dates from the admin screen.",
+          "A whole house in Melaka for eight. Guests add people and see at once who sleeps in which room, then pick free dates and see the price. The owner confirms bookings and closes dates from a phone.",
         d2Fits:
-          "<b>Good for</b> clinics, tuition, gyms, homestays, aircond service, home cleaning and car wash.",
-        d2Admin: "Admin screen (PIN 1234)",
+          "<b>Good for</b> homestays, chalets, villas, event halls and car rental. Clinics, tuition centres and gyms can use the same booking system.",
+        d2Admin: "Owner view (PIN 1234)",
         d3Kind: "Chef's counter restaurant website",
         d3Text:
           "Twelve seats facing an open kitchen, a menu chosen by the chef and two seatings a night. Guests book their seats, or the whole counter for 12, and a WhatsApp message is ready to send. The site is in English.",
@@ -1443,6 +1690,11 @@
           "Ten seats around an open kitchen. Guests pick a date and a time slot that shows the seats left, then tap their own seats and see the view from each one in 3D. The seats are held at once while the deposit is arranged. The site is in English.",
         d4Fits: "<b>Good for</b> fine dining, omakase counters, cocktail bars and private dining.",
         d4Seat: "Pick a seat in 3D",
+        d5Kind: "Aircond service landing page",
+        d5Text:
+          "One page with one job: getting people to WhatsApp. Customers tap their aircond problem, see the part that usually fails and a sample price, and the message is already written. The page is in Malay.",
+        d5Fits:
+          "<b>Good for</b> aircond, plumbing, home and car cleaning, a single product, or ads on Facebook, TikTok and Google.",
         seeDemo: "Open the demo",
         pickTitle: "What kind of business?",
         kKedai: "Shops and online selling",
@@ -1466,6 +1718,8 @@
         svcTitle: "What I can build",
         s1Title: "Business websites",
         s1Text: "A fast, tidy site on the phone, so customers can easily call, message or visit your shop.",
+        s6Title: "Landing pages",
+        s6Text: "One page for one offer, product or ad on Facebook, TikTok or Google. It has just one button: WhatsApp or order. A business website covers everything you do.",
         s2Title: "Booking and order systems",
         s2Text: "Customers book a slot or order on their own, and you manage it all from one simple screen.",
         s3Title: "Web and mobile apps",
@@ -1477,10 +1731,26 @@
         prodTitle: "Things I built myself",
         prodLead: "I design and build every project myself. Here are two of my own products, live right now.",
         p1Text:
-          "Digital wedding cards with 141 designs and thousands of choices. Guests RSVP, leave wishes and get directions to the venue.",
+          "Digital wedding cards with 171 designs and thousands of choices. Guests RSVP, leave wishes and get directions to the venue.",
         p2Text:
           "An online 3D photo gallery. You walk through a virtual room and see family photos on the walls, with a favourite song playing.",
         openSite: "Open the site ↗",
+        abTitle: "Who I am",
+        abText1: "I'm Irfan, a solutions engineer in Kuala Lumpur. I build websites and systems for small businesses part time.",
+        abText2: "You talk to me directly, and I design and build your site myself.",
+        abLink: "See my full portfolio",
+        altIrfan: "Irfan Hakimi in a dark suit and glasses",
+        fqTitle: "Common questions",
+        q1: "How long does it take?",
+        a1: "Usually 1 to 2 weeks for a normal website. You get the actual finish date together with the quote.",
+        q2: "Do I pay a deposit?",
+        a2: "Yes, 50% to start. You pay the balance before the site goes live.",
+        q3: "Who pays for the domain and hosting?",
+        a3: "The domain is your site's name, like yourshop.com. Hosting is where the site is kept. You pay for both, and both are in your own name. For a normal website, a domain is roughly RM60 to RM90 a year and hosting roughly RM100 to RM350 a year, depending on the provider. First-year prices are often promotions, so check the renewal price too.",
+        q4: "Can I ask for changes?",
+        a4: "Yes. I send a link to try on your phone, you tell me what to change, and I change it before launch. 2 rounds of changes are included.",
+        q5: "Do you help after launch?",
+        a5: "I show you how to use and update your site. Help is free for 30 days after launch. After that, if you want me to keep looking after it, it is RM80 a month: small text and photo updates, and help if something goes wrong with the site.",
         altSanding: "Sanding: a digital wedding card with RSVP",
         altMuseum: "Museum of Us: a 3D gallery room with photos on the walls",
         ctTitle: "Let's talk",
@@ -1501,7 +1771,8 @@
 
       const DEMOS = {
         butik: { href: "/demo/butik/", name: "Maison Ve’ra" },
-        tempahan: { href: "/demo/tempahan/", name: "Klinik Pergigian Teratai Biru" },
+        homestay: { href: "/demo/homestay/", name: "Lapan Selipar" },
+        landing: { href: "/demo/landing/", name: "Sejuk Balik" },
         restoran: { href: "/demo/restoran/", name: "Lindap" },
       };
 
@@ -1521,28 +1792,28 @@
           enName: "a cafe or restaurant",
         },
         klinik: {
-          demo: "tempahan",
+          demo: "homestay",
           ms: "Temujanji dalam talian, peringatan untuk pesakit, dan senarai harian untuk staf.",
           en: "Online appointments, reminders for patients, and a daily list for your staff.",
           msName: "klinik",
           enName: "a clinic",
         },
         servis: {
-          demo: "tempahan",
+          demo: "landing",
           ms: "Pelanggan pilih servis, kawasan dan masa. Anda urus semua kerja dari satu skrin.",
           en: "Customers pick the service, area and time. You manage every job from one screen.",
           msName: "servis rumah atau kereta",
           enName: "a home or car service",
         },
         kelas: {
-          demo: "tempahan",
+          demo: "homestay",
           ms: "Jadual kelas, pendaftaran pelajar atau ahli, dan rekod yuran di satu tempat.",
           en: "Class timetables, student or member sign ups, and fee records in one place.",
           msName: "pusat tuisyen, gim atau kelas",
           enName: "a tuition centre, gym or class",
         },
         homestay: {
-          demo: "tempahan",
+          demo: "homestay",
           ms: "Kalendar tarikh kosong, tempahan terus, dan maklumat daftar masuk untuk tetamu.",
           en: "A calendar of free dates, direct bookings, and check in details for guests.",
           msName: "homestay",
